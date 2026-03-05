@@ -1,0 +1,9 @@
+[package]
+name = "node"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+libp2p = { version = "0.54", features = ["kad", "noise", "tcp", "yamux", "ed25519", "tokio"] }
+anyhow = "1"
